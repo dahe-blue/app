@@ -1,0 +1,28 @@
+import type { Contact } from '../types'
+
+export const mockContacts: Contact[] = [
+  { id: 'c1', name: '安安', initial: 'A', avatarText: '安' },
+  { id: 'c2', name: '白露', initial: 'B', avatarText: '白' },
+  { id: 'c3', name: '陈晨', initial: 'C', avatarText: '陈' },
+  { id: 'c4', name: '邓超', initial: 'D', avatarText: '邓' },
+  { id: 'c5', name: 'Eason', initial: 'E', avatarText: 'E' },
+  { id: 'c6', name: '方芳', initial: 'F', avatarText: '方' },
+  { id: 'c7', name: '高翔', initial: 'G', avatarText: '高' },
+  { id: 'c8', name: '韩梅', initial: 'H', avatarText: '韩' },
+  { id: 'c9', name: 'Iris', initial: 'I', avatarText: 'I' },
+  { id: 'c10', name: '蒋杰', initial: 'J', avatarText: '蒋' },
+  { id: 'c11', name: '孔琳', initial: 'K', avatarText: '孔' },
+  { id: 'c12', name: '刘洋', initial: 'L', avatarText: '刘' },
+  { id: 'c13', name: '马可', initial: 'M', avatarText: '马' },
+  { id: 'c14', name: '宁宁', initial: 'N', avatarText: '宁' },
+  { id: 'c15', name: '欧阳', initial: 'O', avatarText: '欧' },
+  { id: 'c16', name: '彭鹏', initial: 'P', avatarText: '彭' },
+  { id: 'c17', name: '齐琪', initial: 'Q', avatarText: '齐' },
+  { id: 'c18', name: '任浩', initial: 'R', avatarText: '任' },
+  { id: 'c19', name: '孙悦', initial: 'S', avatarText: '孙' },
+  { id: 'c20', name: '田甜', initial: 'T', avatarText: '田' },
+  { id: 'c21', name: '王伟', initial: 'W', avatarText: '王' },
+  { id: 'c22', name: '徐璐', initial: 'X', avatarText: '徐' },
+  { id: 'c23', name: '杨帆', initial: 'Y', avatarText: '杨' },
+  { id: 'c24', name: '赵敏', initial: 'Z', avatarText: '赵' },
+]
